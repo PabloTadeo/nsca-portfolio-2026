@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supplementary Figures | Dr. Pablo T. Ríos-Gallardo</title>
+    <style>
+        :root {
+            --primary-color: #1a1a1a;
+            --secondary-color: #4a5568;
+            --bg-color: #f7fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--primary-color);
+            margin: 0;
+            padding: 3rem 1.5rem;
+            line-height: 1.6;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.02em;
+        }
+        .header p {
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+        }
+        .instruction {
+            display: inline-block;
+            background-color: #edf2f7;
+            padding: 0.5rem 1rem;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            border: 1px solid var(--border-color);
+        }
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .figure-card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border: 1px solid var(--border-color);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .figure-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+        }
+        .figure-wrapper {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            background-color: #f8fafc;
+            border-radius: 4px;
+        }
+        .figure-card img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            object-fit: contain;
+            cursor: zoom-in;
+            border: 1px solid #f1f5f9;
+        }
+        .figure-caption {
+            font-weight: 600;
+            color: #2d3748;
+            font-size: 1rem;
+            text-align: center;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border-color);
+        }
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+            .header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Elastic Index Profile Analysis</h1>
+        <p>Supplementary High-Resolution Figures</p>
+        <div class="instruction">
+            Tap or click on any figure to view its full-resolution version.
+        </div>
+    </div>
+
+    <div class="gallery-container">
+        <!-- Figure 1 -->
+        <div class="figure-card">
+            <div class="figure-wrapper">
+                <a href="Fig1_EI_by_Sex.png" target="_blank">
+                    <img src="Fig1_EI_by_Sex.png" alt="Elastic Index by Sex">
+                </a>
+            </div>
+            <div class="figure-caption">Figure 1. Elastic Index by Sex</div>
+        </div>
+
+        <!-- Figure 2 -->
+        <div class="figure-card">
+            <div class="figure-wrapper">
+                <a href="Fig2_EI_by_Country.jpg" target="_blank">
+                    <img src="Fig2_EI_by_Country.jpg" alt="Elastic Index by Country">
+                </a>
+            </div>
+            <div class="figure-caption">Figure 2. Elastic Index by Country</div>
+        </div>
+
+        <!-- Figure 3 -->
+        <div class="figure-card">
+            <div class="figure-wrapper">
+                <a href="Fig3_EI_by_Sport.png" target="_blank">
+                    <img src="Fig3_EI_by_Sport.png" alt="Elastic Index by Sport Category">
+                </a>
+            </div>
+            <div class="figure-caption">Figure 3. Elastic Index by Sport Category</div>
+        </div>
+
+        <!-- Figure 4 -->
+        <div class="figure-card">
+            <div class="figure-wrapper">
+                <a href="Fig4_SJ_vs_CMJ.png" target="_blank">
+                    <img src="Fig4_SJ_vs_CMJ.png" alt="SJ vs. CMJ Colored by Elastic Index">
+                </a>
+            </div>
+            <div class="figure-caption">Figure 4. SJ vs. CMJ Analysis</div>
+        </div>
+    </div>
+
+</body>
+</html>
